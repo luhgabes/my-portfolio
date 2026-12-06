@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOUR NAME — Graphic Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="layout">
+    <!-- LEFT STICKY COLUMN: Identity, Bio, Services, Contact -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          AVAILABLE FOR COMMISSIONS
+        </div>
+
+        <h1 class="site-title">YOUR NAME<br /><span>DESIGN STUDIO</span></h1>
+
+        <p class="bio">
+          Graphic designer specializing in brand identity, custom streetwear apparel graphics, event flyers, and clean print collateral. Built for clarity, bold typography, and print-ready precision.
+        </p>
+
+        <div class="meta-block">
+          <h2 class="meta-heading">DISCIPLINES</h2>
+          <ul class="discipline-list">
+            <li>Brand Identity &amp; Logos</li>
+            <li>Apparel &amp; Merch Graphics</li>
+            <li>Event Flyers &amp; Social Media</li>
+            <li>Print Collateral &amp; Rate Cards</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sidebar-bottom">
+        <h2 class="meta-heading">CONTACT &amp; LINKS</h2>
+        <div class="contact-links">
+          <a href="mailto:hello@yourdomain.com" class="btn-primary">EMAIL FOR INQUIRIES ↗</a>
+          <div class="social-row">
+            <a href="https://instagram.com" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://behance.net" target="_blank" rel="noopener">Behance</a>
+            <a href="https://discord.com" target="_blank" rel="noopener">Discord</a>
+          </div>
+        </div>
+        <p class="copyright">© <span id="year"></span> YOUR NAME. ALL RIGHTS RESERVED.</p>
+      </div>
+    </aside>
+
+    <!-- RIGHT SCROLLABLE COLUMN: Filter Bar + Project Grid -->
+    <main class="content">
+      <header class="filter-bar" aria-label="Filter projects by category">
+        <span class="filter-label">FILTER:</span>
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All Work (06)</button>
+          <button class="filter-btn" data-filter="branding">Branding</button>
+          <button class="filter-btn" data-filter="apparel">Apparel</button>
+          <button class="filter-btn" data-filter="flyers">Flyers &amp; Print</button>
+        </div>
+      </header>
+
+      <section class="project-grid" id="projectGrid">
+        <!-- PROJECT 01 -->
+        <article class="project-card" data-category="apparel" data-title="Heritage Streetwear Capsule" data-year="2026" data-client="Independent Apparel Brand" data-tools="Affinity Designer, Affinity Photo" data-desc="Front chest typographic lockup and full-back halftone illustration prepared for 2-color plastisol screen printing on heavyweight cotton blanks.">
+          <div class="card-header">
+            <span class="card-index">01</span>
+            <span class="card-tag">APPAREL</span>
+          </div>
+          <div class="card-image">
+            <!-- Replace src with your own image path, e.g., images/project-1.jpg -->
+            <img src="https://placehold.co/900x675/111111/F4F4F0?text=01+APPAREL+MOCKUP" alt="Heritage Streetwear Capsule t-shirt graphic" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Heritage Streetwear Capsule</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 02 -->
+        <article class="project-card" data-category="branding" data-title="Monolith Visual Identity" data-year="2026" data-client="Monolith Studio" data-tools="Affinity Designer" data-desc="Complete monochrome logo suite, custom geometric wordmark, social avatars, and brand usage guidelines.">
+          <div class="card-header">
+            <span class="card-index">02</span>
+            <span class="card-tag">BRANDING</span>
+          </div>
+          <div class="card-image">
+            <img src="https://placehold.co/900x675/E8E8E3/111111?text=02+BRAND+IDENTITY" alt="Monolith Visual Identity logo system" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Monolith Visual Identity</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 03 -->
+        <article class="project-card" data-category="flyers" data-title="Night Shift Music Event Flyer" data-year="2026" data-client="Live Event Production" data-tools="Affinity Photo, Affinity Designer" data-desc="High-contrast promotional poster and square social media carousel built for instant legibility on mobile feeds.">
+          <div class="card-header">
+            <span class="card-index">03</span>
+            <span class="card-tag">FLYERS &amp; PRINT</span>
+          </div>
+          <div class="card-image">
+            <img src="https://placehold.co/900x675/111111/F4F4F0?text=03+EVENT+FLYER" alt="Night Shift Music Event Flyer" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Night Shift Music Event Flyer</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 04 -->
+        <article class="project-card" data-category="flyers" data-title="Builder Rate Card &amp; Spec Sheet" data-year="2026" data-client="Construction &amp; Fabrication" data-tools="Affinity Publisher, Affinity Designer" data-desc="Structured multi-column pricing and material comparison sheet designed for rapid client quoting.">
+          <div class="card-header">
+            <span class="card-index">04</span>
+            <span class="card-tag">FLYERS &amp; PRINT</span>
+          </div>
+          <div class="card-image">
+            <img src="https://placehold.co/900x675/E8E8E3/111111?text=04+PRICING+SHEET" alt="Builder Rate Card and Spec Sheet" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Builder Rate Card &amp; Spec Sheet</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 05 -->
+        <article class="project-card" data-category="apparel" data-title="Motorsport Club Jersey &amp; Crest" data-year="2026" data-client="Local Riding Crew" data-tools="Affinity Designer" data-desc="Vector emblem badge, sleeve number typography, and reflective vinyl decal pack.">
+          <div class="card-header">
+            <span class="card-index">05</span>
+            <span class="card-tag">APPAREL</span>
+          </div>
+          <div class="card-image">
+            <img src="https://placehold.co/900x675/111111/F4F4F0?text=05+CREST+%26+APPAREL" alt="Motorsport Club Jersey and Crest" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Motorsport Club Jersey &amp; Crest</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+
+        <!-- PROJECT 06 -->
+        <article class="project-card" data-category="branding" data-title="Minimalist Packaging &amp; Label System" data-year="2026" data-client="Artisan Goods Co." data-tools="Affinity Designer" data-desc="Modular Swiss-grid product labels using strict typographic hierarchy and zero unnecessary ornament.">
+          <div class="card-header">
+            <span class="card-index">06</span>
+            <span class="card-tag">BRANDING</span>
+          </div>
+          <div class="card-image">
+            <img src="https://placehold.co/900x675/E8E8E3/111111?text=06+PACKAGING+SYSTEM" alt="Minimalist Packaging and Label System" loading="lazy" />
+          </div>
+          <div class="card-footer">
+            <h3>Minimalist Packaging &amp; Label System</h3>
+            <span class="view-prompt">View Project +</span>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <!-- LIGHTBOX MODAL FOR CASE STUDY DETAILS -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top">
+        <span class="modal-meta-tag" id="modalCategory">CATEGORY</span>
+        <button class="modal-close" id="closeModal" aria-label="Close modal">CLOSE [ESC]</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-img-wrap">
+          <img id="modalImage" src="" alt="" />
+        </div>
+        <div class="modal-details">
+          <h2 id="modalTitle">Project Title</h2>
+          <p id="modalDesc" class="modal-desc"></p>
+          <dl class="modal-specs">
+            <div>
+              <dt>CLIENT</dt>
+              <dd id="modalClient">—</dd>
+            </div>
+            <div>
+              <dt>YEAR</dt>
+              <dd id="modalYear">—</dd>
+            </div>
+            <div>
+              <dt>TOOLS</dt>
+              <dd id="modalTools">—</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
